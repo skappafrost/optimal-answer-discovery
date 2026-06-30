@@ -88,6 +88,9 @@ def sequential_elimination(
         Best-case attempts:  N + 1
     """
     # --- Step 1: Baseline ---
+    if N == 0:
+        return [], 0
+
     all_a = ['A'] * N
     score_baseline = submit_fn(all_a)
     attempt_count = 1  # account for the baseline
